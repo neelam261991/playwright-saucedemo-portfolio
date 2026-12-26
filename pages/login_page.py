@@ -1,10 +1,11 @@
 class LoginPage:
     def __init__(self, page):
         self.page = page
-        # SauceDemo ke elements (Locators)
         self.username_input = page.locator("#user-name")
         self.password_input = page.locator("#password")
         self.login_button = page.locator("#login-button")
+        # Naya locator: Red error message ke liye
+        self.error_message = page.locator("[data-test='error']")
 
     def open_url(self):
         self.page.goto("https://saucedemo.com")
