@@ -1,3 +1,5 @@
+
+from playwright.sync_api import expect
 from pages.login_page import LoginPage
 from pages.inventory_page import InventoryPage
 
@@ -56,8 +58,8 @@ def test_verify_added_item_in_cart_page(page):
 
     # Cart page kholein aur verify karein ki wahi product cart mein hai
     inventory_page.open_cart()
-    cart_item_name = page.locator(".inventory_item_name").inner_text()
-    assert cart_item_name == expected_name
+    expect(page).to_have_url("https://saucedemo.com")
+    expect(page.locator(".inventory_item_name")).to_have_text(expected_name)
 
 def test_sort_low_to_high_and_add_cheapest_product(page):
     login_page = LoginPage(page)
