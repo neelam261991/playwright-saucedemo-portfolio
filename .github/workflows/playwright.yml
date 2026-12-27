@@ -15,7 +15,8 @@ jobs:
           python-version: '3.11'
       - name: Install dependencies
         run: |
-          pip install pytest-playwright pytest-html
+          python -m pip install --upgrade pip
+          pip install pytest playwright pytest-playwright pytest-html
           playwright install chromium --with-deps
       - name: Run Playwright tests
-        run: pytest
+        run: python -m pytest --browser chromium
