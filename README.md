@@ -31,6 +31,10 @@ playwright-saucedemo-portfolio/
 2. **Product & Cart Management (`test_cart.py` — 7 Tests):** Single & multiple item selection using index (`.nth()`), price sorting (Low to High), product details page addition, cart verification, and removal from inventory/cart pages.
 3. **Checkout Flow (`test_checkout.py` — 3 Tests):** Complete end-to-end order placement (`Thank you for your order!`) and negative form validations (missing first name & postal code).
 
+### Next Practice Goal
+- Starting LetCode Workspace automation practice with Python & Pytest (POM).
+
+
 ## ▶️ How to Run the Tests
 1. Install dependencies:
    ```bash
